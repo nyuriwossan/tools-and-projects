@@ -45,7 +45,7 @@ test("創作ツールのデータが正しく登録されている", async () =>
   }
 });
 
-test("AI Chat / Roleplay カテゴリに3ツールがまとまっている", async () => {
+test("AI Chat / Roleplay カテゴリに4ツールがまとまっている", async () => {
   const { creativeGroups } = await loadData();
   const chat = creativeGroups.find((group) => group.id === "ai-chat");
   assert.ok(chat);
@@ -54,6 +54,7 @@ test("AI Chat / Roleplay カテゴリに3ツールがまとまっている", asy
     [
       "https://nyuriwossan.github.io/chat-deco-workshop/",
       "https://nyuriwossan.github.io/lorebook-lab/",
+      "https://nyuriwossan.github.io/persona-tuning-workshop/",
       "https://nyuriwossan.github.io/plot-workshop/",
     ],
   );

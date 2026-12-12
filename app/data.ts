@@ -67,15 +67,15 @@ export const creativeGroups: ToolGroup[] = [
     subtitle: "要素・背景・構図を言葉に組み立て、一枚の解像度を上げる。",
     tools: [
       {
-        title: "AI画像プロンプトビルダー",
+        title: "AI画像生成ビルダー App",
         description:
-          "髪・目・表情などをタップで選び、英語タグをまとめてコピー。",
+          "キャラ・衣装・ポーズ・背景のタグを選び、作業台でひとつのプロンプトに。",
         href: "https://nyuriwossan.github.io/ai-image-builder/app/",
         label: "PROMPT BUILDER",
         purpose: "要素を選んでプロンプト作成",
         thumbnail: {
           src: "/thumbnails/ai-image-builder.webp",
-          alt: "AI画像プロンプトビルダーの操作画面。年齢感や体格のタグを選ぶと、画面下部に英語のプロンプトが組み上がっている。",
+          alt: "AI画像生成ビルダー Appの操作画面。年齢感や体格のタグを選ぶと、画面下部に英語のプロンプトが組み上がっている。",
         },
       },
       {
@@ -100,6 +100,30 @@ export const creativeGroups: ToolGroup[] = [
         thumbnail: {
           src: "/thumbnails/pose-composition-workshop.webp",
           alt: "ポーズ・構図プロンプト工房の確認と出力画面。立ち姿のプリセットから作った構造と、英語のプロンプトが並んでいる。",
+        },
+      },
+      {
+        title: "キャラ挿絵プロンプト工房",
+        description:
+          "キャラの設定を固定し、場面ごとの仕草や表情を挿絵用の英語プロンプトに。",
+        href: "https://nyuriwossan.github.io/character-scene-prompt-workshop/",
+        label: "CHARACTER SCENE",
+        purpose: "同じキャラで物語の一場面を描く",
+        thumbnail: {
+          src: "/thumbnails/character-scene-prompt-workshop.webp",
+          alt: "キャラ挿絵プロンプト工房の編集室。場面のプリセットと編集中のシーンが並ぶ。",
+        },
+      },
+      {
+        title: "画風調合工房",
+        description:
+          "線や塗りのタグに強弱をつけ、PixAI・NovelAI向けのプロンプトに。",
+        href: "https://nyuriwossan.github.io/style-blending-workshop/",
+        label: "STYLE BLENDING",
+        purpose: "描線や塗りの強さを調合する",
+        thumbnail: {
+          src: "/thumbnails/style-blending-workshop.webp",
+          alt: "画風調合工房の調合画面。画風や品質、仕上げのタグを選んで組み合わせる。",
         },
       },
     ],
@@ -158,6 +182,18 @@ export const creativeGroups: ToolGroup[] = [
           alt: "コンセプトファッション工房の操作画面。大きなテーマを選ぶと、右側に仕立て上がりの衣装プロンプトが表示されている。",
         },
       },
+      {
+        title: "衣装設計工房 — Costume Builder",
+        description:
+          "服に襟や袖を留め、重ね着まで英語プロンプトに。仕立てた衣装は保存して再利用。",
+        href: "https://nyuriwossan.github.io/costume-builder/",
+        label: "COSTUME BUILDER",
+        purpose: "襟や袖から重ね着まで設計",
+        thumbnail: {
+          src: "/thumbnails/costume-builder.webp",
+          alt: "衣装設計工房の開始画面。衣装の仕立て方と、設計やライブラリへの入口。",
+        },
+      },
     ],
   },
   {
@@ -189,7 +225,7 @@ export const creativeGroups: ToolGroup[] = [
       {
         title: "創作OCメーカー",
         description:
-          "世界観や性別を選ぶと、名前・外見・性格つきのOCの種を生成。",
+          "名前だけでも、設定まるごとでも。生まれたOCを図鑑や相関図にまとめられる。",
         href: "https://nyuriwossan.github.io/creative-oc-maker/",
         label: "OC MAKER",
         purpose: "オリジナルキャラを自動生成",
@@ -199,7 +235,7 @@ export const creativeGroups: ToolGroup[] = [
         },
       },
       {
-        title: "創作OC倉庫",
+        title: "創作OC保管倉庫",
         description:
           "OCの設定・プロット・画像をまとめて保存。タグで絞り込みもできる。",
         href: "https://nyuriwossan.github.io/oc-souko/",
@@ -207,7 +243,7 @@ export const creativeGroups: ToolGroup[] = [
         purpose: "キャラ設定を保管・整理する",
         thumbnail: {
           src: "/thumbnails/oc-souko.webp",
-          alt: "創作OC倉庫の一覧画面。検索欄とタグの絞り込みの下に、保存したOCがカードで並んでいる。",
+          alt: "創作OC保管倉庫の一覧画面。検索欄とタグの絞り込みの下に、保存したOCがカードで並んでいる。",
         },
       },
     ],
@@ -216,7 +252,7 @@ export const creativeGroups: ToolGroup[] = [
     id: "ai-chat",
     title: "AI Chat / Roleplay",
     shortTitle: "AIチャット",
-    subtitle: "物語を走らせる前の、仕込みと点検。プロット・ロアブック・紹介文を整える。",
+    subtitle: "物語を走らせる前に、人格・プロット・ロアブック・紹介文を整える。",
     tools: [
       {
         title: "プロット設計工房",
@@ -255,13 +291,25 @@ export const creativeGroups: ToolGroup[] = [
           alt: "AIチャット装飾工房でキャラクター紹介テンプレートを編集している画面。左の入力欄と、右の装飾プレビューが並んでいる。",
         },
       },
+      {
+        title: "キャラ人格調律工房",
+        description:
+          "スライダーで性格を調整し、AIチャット用の行動規則をMarkdownで出力。",
+        href: "https://nyuriwossan.github.io/persona-tuning-workshop/",
+        label: "PERSONA TUNING",
+        purpose: "関係の深まりに合わせて人格を調律",
+        thumbnail: {
+          src: "/thumbnails/persona-tuning-workshop.webp",
+          alt: "キャラ人格調律工房で単独人格と段階変化型を切り替え、調律する項目を選ぶ画面。",
+        },
+      },
     ],
   },
   {
     id: "support",
     title: "Idea / Support",
-    shortTitle: "アイデア・辞典",
-    subtitle: "思いがけない着火点と、迷ったときの辞典。",
+    shortTitle: "アイデア・制作支援",
+    subtitle: "物語のタネを引き、言葉を探し、作品に似合う色と文字をつくる。",
     tools: [
       {
         title: "創作アイデアガチャ",
@@ -288,7 +336,7 @@ export const creativeGroups: ToolGroup[] = [
         },
       },
       {
-        title: "画像タグ辞典",
+        title: "AI画像生成タグ・フレーズ辞典",
         description:
           "「眠そう」など日本語で検索し、英語タグや近い表現を見つけられる。",
         href: "https://nyuriwossan.github.io/ai-image-tag-dictionary/",
@@ -296,7 +344,31 @@ export const creativeGroups: ToolGroup[] = [
         purpose: "日本語から画像生成タグを探す",
         thumbnail: {
           src: "/thumbnails/ai-image-tag-dictionary.webp",
-          alt: "画像タグ辞典で「眠そう」と検索した画面。近い候補と、英語タグつきの検索結果が表示されている。",
+          alt: "AI画像生成タグ・フレーズ辞典で「眠そう」と検索した画面。近い候補と、英語タグつきの検索結果が表示されている。",
+        },
+      },
+      {
+        title: "にゅりカラーパレット工房",
+        description:
+          "色を見比べ、PixAIのTsubaki.3用にHEXコードと比率をまとめる。",
+        href: "https://nyuriwossan.github.io/nyuri-color-palette-workshop/",
+        label: "COLOR PALETTE",
+        purpose: "色の組み合わせと比率を決める",
+        thumbnail: {
+          src: "/thumbnails/nyuri-color-palette-workshop.webp",
+          alt: "にゅりカラーパレット工房で全体・人物・背景を切り替え、色と比率を調整する画面。",
+        },
+      },
+      {
+        title: "オリジナルフォント＆ロゴ制作工房",
+        description:
+          "iPadで描いた文字をタイトルロゴに。フォントもOTFで書き出せる。",
+        href: "https://nyuriwossan.github.io/font-logo-workshop/",
+        label: "FONT & LOGO",
+        purpose: "手書き文字からロゴやフォントを作る",
+        thumbnail: {
+          src: "/thumbnails/font-logo-workshop.webp",
+          alt: "オリジナルフォント＆ロゴ制作工房の文字編集画面。文字一覧から描きたい一字を選べる。",
         },
       },
     ],
