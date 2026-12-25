@@ -89,9 +89,9 @@ GitHub Pages用の手動ビルドでは、`NEXT_PUBLIC_BASE_PATH=/tools-and-proj
 | 01 | Prompt / Workshop（画像プロンプト） | 画面全体・背景・構図・挿絵・画風 |
 | 02 | Look / Fashion（外見・衣装） | 顔立ち・体つき・獣人・衣装 |
 | 03 | LoRA / Training（LoRA学習） | 学習データ設計 |
-| 04 | Character / OC（キャラ設定） | OCの生成と保管 |
+| 04 | Character / OC（キャラ設定） | OCの生成と保管・職業 |
 | 05 | AI Chat / Roleplay（AIチャット） | 人格・プロット・ロアブック・紹介文の装飾 |
-| 06 | Idea / Support（アイデア・制作支援） | ガチャ・タグ辞典・配色・文字制作 |
+| 06 | Idea / Support（アイデア・制作支援） | ガチャ・タグ辞典・配色・文字制作・紹介画像・音楽・開発の依頼文 |
 
 ### テスト
 

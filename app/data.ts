@@ -44,18 +44,32 @@ export type ToolGroup = {
 
 export const educationTools: Tool[] = [
   {
-    title: "中学校国語ガチャ",
+    title: "中学校国語科 授業設計ガチャ",
     description:
-      "学年・教材・言語活動などを組み合わせ、国語授業の構想を広げるきっかけを提案します。",
+      "学年・教材・気になることなど4つを選ぶと、国語の授業案が3つ出ます。指導案の言葉に整えて、コピーや印刷ができます。",
     href: "https://nyuriwossan.github.io/kokugo-lesson-design-gacha/",
     label: "国語・授業設計",
   },
   {
-    title: "道徳タネガチャ",
+    title: "道徳授業のタネガチャ",
     description:
-      "主題や場面から、道徳授業の発問・活動アイデアの「タネ」を引き出します。",
+      "話の種類や考えたいことなど4つを選ぶと、道徳の授業案が3つ出ます。発問や予想される反応まで、指導案の言葉で受け取れます。",
     href: "https://nyuriwossan.github.io/doutoku-lesson-seed-gacha/",
     label: "道徳・授業設計",
+  },
+  {
+    title: "先生のAI依頼文工房",
+    description:
+      "授業、通信、校務などの困りごとを選んで短い質問に答えると、ChatGPTやClaudeに貼れる依頼文ができます。",
+    href: "https://nyuriwossan.github.io/teacher-ai-prompt-workshop/",
+    label: "AI活用・校務",
+  },
+  {
+    title: "視覚教材工房",
+    description:
+      "絵カード、スケジュール、手順書、チェックリストなど、見て分かる教材を作れます。",
+    href: "https://nyuriwossan.github.io/visual-support-studio/",
+    label: "視覚支援・教材づくり",
   },
 ];
 
@@ -246,6 +260,19 @@ export const creativeGroups: ToolGroup[] = [
           alt: "創作OC保管倉庫の一覧画面。検索欄とタグの絞り込みの下に、保存したOCがカードで並んでいる。",
         },
       },
+      {
+        title: "創作職業辞典",
+        alias: "Creative Occupation Atlas",
+        description:
+          "職業と世界観を選ぶと、派生職業の一覧やガチャでキャラの仕事が見つかる。",
+        href: "https://nyuriwossan.github.io/creative-occupation-atlas/",
+        label: "OCCUPATION",
+        purpose: "世界観に合う職業を探す・引く",
+        thumbnail: {
+          src: "/thumbnails/creative-occupation-atlas.webp",
+          alt: "創作職業辞典の一覧画面。魔法使いとファンタジーを選び、29件の派生職業とガチャのボタンが表示されている。",
+        },
+      },
     ],
   },
   {
@@ -309,7 +336,7 @@ export const creativeGroups: ToolGroup[] = [
     id: "support",
     title: "Idea / Support",
     shortTitle: "アイデア・制作支援",
-    subtitle: "物語のタネを引き、言葉を探し、作品に似合う色と文字をつくる。",
+    subtitle: "物語のタネを引き、色や文字、音楽、紹介画像まで作品づくりを支える。",
     tools: [
       {
         title: "創作アイデアガチャ",
@@ -369,6 +396,44 @@ export const creativeGroups: ToolGroup[] = [
         thumbnail: {
           src: "/thumbnails/font-logo-workshop.webp",
           alt: "オリジナルフォント＆ロゴ制作工房の文字編集画面。文字一覧から描きたい一字を選べる。",
+        },
+      },
+      {
+        title: "作品紹介画像工房",
+        alias: "Story Showcase Studio",
+        description:
+          "テーマとレイアウトを選び、作品や登場人物の紹介画像を作る。",
+        href: "https://nyuriwossan.github.io/story-showcase-studio/",
+        label: "SHOWCASE",
+        purpose: "作品の紹介画像をデザインする",
+        thumbnail: {
+          src: "/thumbnails/story-showcase-studio.webp",
+          alt: "作品紹介画像工房の編集画面。王宮のテーマで作った紹介画像のひな型と、編集メニューが表示されている。",
+        },
+      },
+      {
+        title: "音楽プロンプト工房",
+        alias: "Music Prompt Studio",
+        description:
+          "気分や楽器、曲の展開を選び、音楽生成AI向けのプロンプトに。",
+        href: "https://nyuriwossan.github.io/music-prompt-studio/",
+        label: "MUSIC PROMPT",
+        purpose: "楽器と展開から曲を設計する",
+        thumbnail: {
+          src: "/thumbnails/music-prompt-studio.webp",
+          alt: "音楽プロンプト工房の楽器構成エディター。RPG戦闘曲のサンプルで、楽器ごとの演奏と休止が表に並んでいる。",
+        },
+      },
+      {
+        title: "個人開発AI依頼文工房",
+        description:
+          "作りたいツールやゲームを、AIに頼める開発の依頼文にまとめる。",
+        href: "https://nyuriwossan.github.io/dev-ai-prompt-workshop/",
+        label: "DEV PROMPT",
+        purpose: "ツール作りをAIに頼む文を作る",
+        thumbnail: {
+          src: "/thumbnails/dev-ai-prompt-workshop.webp",
+          alt: "個人開発AI依頼文工房の出力画面。質問への答えから組み立てた、アイデア相談用の依頼文が表示されている。",
         },
       },
     ],
