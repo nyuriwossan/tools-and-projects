@@ -190,6 +190,7 @@ export const creativeGroups: ToolGroup[] = [
           "248種の衣装見本を選び、ガチャで好みの衣装プロンプトに。",
         href: "https://nyuriwossan.github.io/bishounen-tailor-atelier/",
         label: "BISHOUNEN TAILOR",
+        thumbnail: "/thumbnails/bishounen-tailor-atelier.webp",
         purpose: "衣装見本を眺めながら仕立てる",
       },
       {
