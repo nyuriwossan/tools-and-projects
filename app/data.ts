@@ -185,6 +185,14 @@ export const creativeGroups: ToolGroup[] = [
         },
       },
       {
+        title: "美青年衣装仕立て工房",
+        description:
+          "248種の衣装見本を選び、ガチャで好みの衣装プロンプトに。",
+        href: "https://nyuriwossan.github.io/bishounen-tailor-atelier/",
+        label: "BISHOUNEN TAILOR",
+        purpose: "衣装見本を眺めながら仕立てる",
+      },
+      {
         title: "コンセプトファッション工房",
         description:
           "感情・神話・民族衣装などのモチーフを、映える衣装プロンプトに。",
