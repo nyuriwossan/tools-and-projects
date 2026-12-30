@@ -71,6 +71,13 @@ export const educationTools: Tool[] = [
     href: "https://nyuriwossan.github.io/visual-support-studio/",
     label: "視覚支援・教材づくり",
   },
+  {
+    title: "校内研究主題ガチャ",
+    description:
+      "年代・研究領域を選び、研究主題、仮説、手立て、検証方法や政策の出典を含む研究案を生成。項目ごとの固定・再抽選もできます。ChatGPTの共有ページで利用できます。",
+    href: "https://chatgpt.com/s/t_6b34bdbc40d48191aac7baaeef590b1c",
+    label: "校内研究・ChatGPT",
+  },
 ];
 
 export const creativeGroups: ToolGroup[] = [

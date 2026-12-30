@@ -272,6 +272,14 @@ export default function CreativePage() {
         <div>
           <strong>にゅりヲ</strong>
           <span>AI CREATIVE TOOLS &amp; ODD LITTLE PROJECTS</span>
+          <a
+            className="creative-annex-entrance"
+            href={pageHref("/annex")}
+            aria-label="別室への入口（成人向け）"
+            title="別室"
+          >
+            <span aria-hidden="true">✦</span>
+          </a>
         </div>
         <a href={pageHref("/")}>BACK TO PORTAL ↑</a>
       </footer>

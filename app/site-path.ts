@@ -4,7 +4,7 @@ export const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ??
   "https://tools-and-projects-hub.nyuriwo.chatgpt.site";
 
-export function pageHref(path: "/" | "/education" | "/creative") {
+export function pageHref(path: "/" | "/education" | "/creative" | "/annex") {
   if (!basePath) {
     return path;
   }

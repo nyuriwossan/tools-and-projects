@@ -205,3 +205,35 @@ test("ツールカードは1枚につきリンク1つで、画像と安全な属
     }
   });
 });
+
+
+test("校内研究主題ガチャは教育ページのみに掲載する", async () => {
+  const url = "https://chatgpt.com/s/t_6b34bdbc40d48191aac7baaeef590b1c";
+  const { educationTools, creativeGroups } = await loadData();
+  const education = await read("dist/client/education.html");
+  assert.equal(educationTools.filter(tool => tool.href === url).length, 1);
+  assert.ok(education.includes(url));
+  assert.ok(!creativeGroups.flatMap(group => group.tools).some(tool => tool.href === url));
+  assert.ok(!(await read("dist/client/creative.html")).includes(url));
+});
+
+test("別室は創作側のみから案内し、通常の一覧には成人向けツールを含めない", async () => {
+  const adultUrl = "https://voice-expression-studio.nyuriwo.workers.dev/";
+  const [home, education, creative, annex] = await Promise.all([
+    read("dist/client/index.html"),
+    read("dist/client/education.html"),
+    read("dist/client/creative.html"),
+    read("dist/client/annex.html"),
+  ]);
+  for (const html of [home, education]) {
+    assert.doesNotMatch(html, /href="[^"]*\/annex(?:\.html)?"/);
+  }
+  for (const html of [home, education, creative]) {
+    assert.ok(!html.includes(adultUrl));
+  }
+  assert.match(creative, /href="[^"]*\/annex(?:\.html)?"/);
+  assert.match(annex, /<meta[^>]*name="robots"[^>]*content="[^"]*noindex[^"]*"/i);
+  assert.ok(annex.includes(adultUrl));
+  assert.ok(annex.includes("20歳以上です"));
+  assert.match(annex, /href="[^"]*\/creative(?:\.html)?"/);
+});

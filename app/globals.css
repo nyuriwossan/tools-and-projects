@@ -1626,3 +1626,113 @@ img {
     animation-iteration-count: 1 !important;
   }
 }
+
+
+/* Creative annex: a discreet but keyboard-accessible entrance */
+.creative-footer .creative-annex-entrance {
+  display: inline-flex;
+  min-width: 44px;
+  min-height: 44px;
+  align-self: flex-start;
+  align-items: center;
+  justify-content: flex-start;
+  color: var(--creative-muted);
+}
+.creative-footer .creative-annex-entrance span {
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+.creative-footer .creative-annex-entrance:hover,
+.creative-footer .creative-annex-entrance:focus-visible {
+  color: var(--gold);
+}
+.creative-footer .creative-annex-entrance:hover span,
+.creative-footer .creative-annex-entrance:focus-visible span {
+  color: var(--gold);
+}
+
+.annex-page {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: clamp(24px, 7vw, 88px) 20px;
+  background: radial-gradient(ellipse at 50% 8%, #421e30 0%, #1d111b 44%, #130f13 85%);
+  color: var(--ivory);
+}
+.annex-panel {
+  width: min(100%, 570px);
+  padding: clamp(28px, 6vw, 56px);
+  border: 1px solid #806a4d;
+  outline: 1px solid #483640;
+  outline-offset: 5px;
+  background: #1c161d;
+  box-shadow: 0 24px 65px #0e090c80;
+}
+.annex-kicker {
+  margin: 0 0 16px;
+  color: var(--gold);
+  font-size: .75rem;
+  letter-spacing: .2em;
+  font-weight: 700;
+}
+.annex-panel h1 {
+  margin: 0 0 14px;
+  font-family: var(--font-jp-serif);
+  font-size: clamp(2rem, 7vw, 3rem);
+  font-weight: 500;
+}
+.annex-panel p {
+  line-height: 1.8;
+}
+.annex-notice {
+  margin: 0 0 28px;
+  color: #d6bec5;
+  font-size: .94rem;
+}
+.annex-tool {
+  padding: 25px 0;
+  border-top: 1px solid #5a444d;
+  border-bottom: 1px solid #5a444d;
+}
+.annex-tool h2 {
+  margin: 0 0 8px;
+  font-family: var(--font-jp-serif);
+  font-size: 1.45rem;
+  font-weight: 500;
+}
+.annex-tool p {
+  margin: 0 0 22px;
+  color: #c9bcc4;
+  font-size: .9rem;
+}
+.annex-action, .annex-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  text-decoration: none;
+}
+.annex-action {
+  width: 100%;
+  background: #74344d;
+  color: #fff5f0;
+  border: 1px solid #c89b87;
+  padding: 12px;
+  text-align: center;
+  font-size: .92rem;
+  font-weight: 700;
+}
+.annex-action:hover {
+  background: #8a415c;
+}
+.annex-back {
+  margin-top: 22px;
+  color: #d6bec5;
+  font-size: .9rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.annex-action:focus-visible, .annex-back:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
