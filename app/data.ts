@@ -360,6 +360,19 @@ export const creativeGroups: ToolGroup[] = [
         },
       },
       {
+        title: "世界観設計工房",
+        alias: "Worldbuilding Studio",
+        description:
+          "22の分野から選んで世界を設計。矛盾を点検し、設定資料やAI用の文章に。",
+        href: "https://nyuriwossan.github.io/worldbuilding-studio/",
+        label: "WORLDBUILDING",
+        purpose: "国・文化・魔法まで世界観を設計",
+        thumbnail: {
+          src: "/thumbnails/worldbuilding-studio.webp",
+          alt: "世界観設計工房の海図の画面。見本の世界「霧の三国」を開き、決めた分野が海の上の陸地として表示されている。",
+        },
+      },
+      {
         title: "美青年錬成ガチャ",
         description:
           "容姿や衣装を組み合わせ、画像生成用プロンプトを作成。",
