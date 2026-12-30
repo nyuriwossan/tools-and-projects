@@ -233,7 +233,10 @@ test("別室は創作側のみから案内し、通常の一覧には成人向�
   }
   assert.match(creative, /href="[^"]*\/annex(?:\.html)?"/);
   assert.match(annex, /<meta[^>]*name="robots"[^>]*content="[^"]*noindex[^"]*"/i);
-  assert.ok(annex.includes(adultUrl));
-  assert.ok(annex.includes("20歳以上です"));
+  assert.ok(!annex.includes(adultUrl), "施錠状態のHTMLに外部リンクがある");
+  assert.ok(annex.includes("20歳未満"));
+  assert.ok(annex.includes("やまなし、おちなし、いみなしの数字。"));
+  assert.ok(annex.includes('type="password"'));
+  assert.ok(annex.includes("扉を開く"));
   assert.match(annex, /href="[^"]*\/creative(?:\.html)?"/);
 });

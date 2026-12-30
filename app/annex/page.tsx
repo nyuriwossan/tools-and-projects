@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { pageHref } from "../site-path";
+import AnnexGate from "./annex-gate";
 
 export const metadata: Metadata = {
   title: "別室",
@@ -21,18 +22,7 @@ export default function AnnexPage() {
           この先には成人向けの創作表現を扱うツールがあります。
           20歳未満の方はご利用をお控えください。
         </p>
-        <article className="annex-tool">
-          <h2>艶声コピペ工房</h2>
-          <p>成人向けの創作に使う声や台詞の表現を組み立てるツール。</p>
-          <a
-            className="annex-action"
-            href="https://voice-expression-studio.nyuriwo.workers.dev/"
-            target="_blank"
-            rel="noopener noreferrer nofollow"
-          >
-            20歳以上です・工房を開く ↗
-          </a>
-        </article>
+        <AnnexGate />
         <a className="annex-back" href={pageHref("/creative")}>
           ← 創作工房に戻る
         </a>
