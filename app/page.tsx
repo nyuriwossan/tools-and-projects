@@ -1,3 +1,4 @@
+import { assetHref } from "./site-path";
 import type { Metadata } from "next";
 import { pageHref } from "./site-path";
 
@@ -80,6 +81,7 @@ export default function Home() {
       <footer className="portal-footer">
         <p>TOOLS &amp; PROJECTS — 2026</p>
         <span aria-hidden="true">SCROLL TO CHOOSE</span>
+        <a href={assetHref("/terms.html")}>共通利用規約</a>
       </footer>
     </div>
   );

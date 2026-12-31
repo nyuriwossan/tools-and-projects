@@ -282,6 +282,7 @@ export default function CreativePage() {
           </a>
         </div>
         <a href={pageHref("/")}>BACK TO PORTAL ↑</a>
+        <a href={assetHref("/terms-creative.html")}>共通利用規約</a>
       </footer>
     </div>
   );

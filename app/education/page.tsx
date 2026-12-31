@@ -1,3 +1,4 @@
+import { assetHref } from "../site-path";
 import type { Metadata } from "next";
 import { educationTools } from "../data";
 import { absoluteAssetUrl } from "../site-path";
@@ -108,6 +109,7 @@ export default function EducationPage() {
       <footer className="education-footer">
         <p>個人制作の教育支援ツールです。</p>
         <span>EDUCATIONAL TOOLS FOR LESSON SUPPORT</span>
+        <a href={assetHref("/terms-education.html")}>共通利用規約</a>
       </footer>
     </div>
   );
