@@ -328,13 +328,13 @@ export const creativeGroups: ToolGroup[] = [
       {
         title: "AIチャット装飾工房",
         description:
-          "テンプレートに書き込むだけで、Markdownの装飾つき文章をコピー。",
+          "33種のテンプレートから飾りつきの文章を作成。ZETA向けの見え方も確認できる。",
         href: "https://nyuriwossan.github.io/chat-deco-workshop/",
         label: "CHAT DECO",
         purpose: "紹介文や設定をきれいに飾る",
         thumbnail: {
           src: "/thumbnails/chat-deco-workshop.webp",
-          alt: "AIチャット装飾工房でキャラクター紹介テンプレートを編集している画面。左の入力欄と、右の装飾プレビューが並んでいる。",
+          alt: "AIチャット装飾工房でキャラクター紹介テンプレートを編集している画面。左に王宮スタイルの入力欄、右にZETA紹介文向けの暗い背景のプレビューが並んでいる。",
         },
       },
       {
